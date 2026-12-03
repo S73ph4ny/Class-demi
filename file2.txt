@@ -20,5 +20,13 @@ sudo apt update
   418  ls -l
   419  echo "this is my second file: > file2.txt
 
+git starch 
+git pull
+git switch
+git switch master
+git branch
+git commit 
+git check out 
+
 echo this is my second file:
 New data pushed of THursday
