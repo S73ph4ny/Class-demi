@@ -1,4 +1,24 @@
 this is my second file: > file2.txt
+GIT/GITHUB COMANDS CLASS
+sudo apt update
+  402  sudo apt install git -y
+  403* git version 2.53.
+  404  git --version
+  405  ssh-keygen -t ed25519 -C "stephasa09@gmail.com"
+  406  eval "$(ssh-agent -s)"
+  407* ssh-add ~/.ssh/id_ed2551
+  408  git config --global user.name S73ph4ny
+  409  git config --global user.email stephasa09@gmail.com
+  410  git config --list
+  411  clear
+  412  mkdir code
+  413  cd code
+  414  ls
+  415  vim app.py
+  416  ls -l
+  417  echo "this is a simple file" . output.txt
+  418  ls -l
+  419  echo "this is my second file: > file2.txt
 
 echo this is my second file:
 New data pushed of THursday
