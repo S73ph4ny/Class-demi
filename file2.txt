@@ -45,6 +45,9 @@ echo "Files in directory:"
 ls -lh
 echo "Practice completed!"
 
+https://github.com/S73ph4ny/IOT1025-lab6.git
+
+
 
 echo this is my second file:
 New data pushed of THursday
