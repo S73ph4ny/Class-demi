@@ -47,7 +47,10 @@ echo "Practice completed!"
 
 https://github.com/S73ph4ny/IOT1025-lab6.git
 
-
+#!/bin/bash
+# IoT Node Health Monitor
+echo "=== Health report: $(hostname) ==="
+echo "Uptime : $(uptime -p)"
 
 echo this is my second file:
 New data pushed of THursday
