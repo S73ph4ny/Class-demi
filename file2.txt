@@ -52,5 +52,7 @@ https://github.com/S73ph4ny/IOT1025-lab6.git
 echo "=== Health report: $(hostname) ==="
 echo "Uptime : $(uptime -p)"
 
+echo "Memory : $(free -h | awk '/^Mem/ {print $3 " used of " $2}')"
+
 echo this is my second file:
 New data pushed of THursday
